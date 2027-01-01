@@ -1,0 +1,41 @@
+---
+HOSTS:
+  debian13-64-1.example.com:
+    platform: debian-13-amd64
+    hypervisor: incus
+    incus_image: images:debian/13/cloud
+    roles:
+      - agent
+      - default
+  almalinux10-64-1:
+    platform: el-10-x86_64
+    hypervisor: incus
+    incus_image: images:almalinux/10/cloud
+    roles:
+      - agent
+  almalinux8-64-1:
+    platform: el-8-x86_64
+    hypervisor: incus
+    incus_image: images:almalinux/8/cloud
+    roles:
+      - agent
+  archlinuxrolling-64-1:
+    platform: archlinux-rolling-x64
+    hypervisor: incus
+    incus_image: images:archlinux/current/cloud
+    roles:
+      - agent
+  fedora44-64-1:
+    platform: fedora-44-x86_64
+    hypervisor: incus
+    incus_image: images:fedora/44/cloud
+    roles:
+      - agent
+  ubuntu2604-64-1:
+    platform: ubuntu-26.04-amd64
+    hypervisor: incus
+    incus_image: images:ubuntu/26.04/cloud
+    roles:
+      - agent
+CONFIG:
+  log_level: verbose
